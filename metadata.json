@@ -1,0 +1,6 @@
+{
+  "name": "Siply",
+  "description": "喝水，也要顺应工作节奏 — 面向办公与长时间用脑人群的温柔治愈系喝水陪伴应用。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

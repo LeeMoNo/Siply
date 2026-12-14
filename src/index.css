@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Siply 00 设计基础 — 浅色模式 */
+  --siply-brand: #176D78;
+  --siply-brand-hover: #135A63;
+  --siply-ink: #183B3E;
+  --siply-bg: #FAF9F4;
+  --siply-water: #A8DCE6;
+  --siply-water-deep: #8CCFDB;
+  --siply-mint: #DDEFE8;
+  --siply-muted: #596E70;
+  --siply-border: #E5E9E3;
+  --siply-surface: #FFFFFF;
+  --siply-surface-soft: #F3F5F0;
+  --siply-on-brand: #FFFFFF;
+  --siply-warn: #B9823C;
+  --siply-notif-canvas: #E7ECEA;
+}
+
+.dark {
+  /* Siply 00 设计基础 — 深色模式 */
+  --siply-brand: #78CBD0;
+  --siply-brand-hover: #64BAC0;
+  --siply-ink: #F4F3EC;
+  --siply-bg: #102D31;
+  --siply-water: #327F89;
+  --siply-water-deep: #327F89;
+  --siply-mint: #21474A;
+  --siply-muted: #B4C5C2;
+  --siply-border: #35595C;
+  --siply-surface: #183C40;
+  --siply-surface-soft: #143337;
+  --siply-on-brand: #102D31;
+  --siply-warn: #D9A05B;
+  --siply-notif-canvas: #0D2427;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--siply-bg);
+    color: var(--siply-ink);
+    font-family: -apple-system, "PingFang SC", "Plus Jakarta Sans", "Noto Sans SC", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .font-display {
+    font-family: -apple-system, "PingFang SC", "Outfit", "Plus Jakarta Sans", "Noto Sans SC", sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes siply-wave-slow {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes siply-wave-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-wave-slow {
+  animation: siply-wave-slow 6.5s linear infinite;
+}
+
+.animate-wave-reverse {
+  animation: siply-wave-reverse 9.5s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wave-slow,
+  .animate-wave-reverse {
+    animation: none;
+  }
+}
+
+.siply-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.siply-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.siply-scroll::-webkit-scrollbar-thumb {
+  background: rgba(89, 110, 112, 0.25);
+  border-radius: 9999px;
+}
